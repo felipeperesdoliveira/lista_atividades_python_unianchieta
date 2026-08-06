@@ -1,0 +1,2 @@
+#    A linguagem Python, é uma linguagem de alto nível, sendo bem próxima aos pseudocódigos, além de que é uma linguagem 
+#    interpretada, realizando a leitura do código linha a linha, agilizando os testes
