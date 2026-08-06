@@ -3,11 +3,11 @@ while True:
     nota2 = int(input("Digite sua segunda nota:\n| "))
     media = (nota1 + nota2) / 2
     if  media >= 6 and media <= 10:
-        print(f"Você foi aprovado com {media:.1f}")
+        print(f"Você foi aprovado com a nota {media:.1f}")
         break
     elif media < 6 and media >=0:
-        print(f"Você foi reprovado")
+        print(f"Você foi reprovado com a nota {media:.1f}")
         break
     else:
-        print("Número inválido")
+        print("Nota inválida")
 
